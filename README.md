@@ -1,5 +1,8 @@
 # Delivery Performance, Delay Risk, and Logistics Efficiency Analysis in Global Supply Chain Operations
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://apl-logistics-delivery-performance-analysis-4ddfrk88uud2fclbp8.streamlit.app/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Research%20Paper-blue)](https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/research_paper.html)
+
 **Case organisation:** APL Logistics (KWE Group)  
 **Dataset:** `APL_Logistics.csv` — 180,519 order records × 40 source fields (164 countries, 23 order regions, 5 markets, 4 shipping modes)  
 **Stack:** Python (pandas · NumPy · SciPy · matplotlib · seaborn · Plotly) · Streamlit · python-docx
@@ -49,8 +52,9 @@ dataset ships in-repo so a fresh clone runs without the raw source.
 2. **Deploy an app** → Repository: `skm-edu4/apl-logistics-delivery-performance-analysis`
 3. Branch: `main` · Main file path: `app.py` (leave default) · **Deploy**
 4. The app is live at `https://<app-name>.streamlit.app`
-5. Make it viewable by anyone: app menu (**⋮ → Settings → App permissions →
-   "Anyone can view this app" → Save**), otherwise visitors are sent to a login.
+5. Make it viewable by anyone: open the app (signed in) → **Share** (top-right) →
+   **"Make this app public"** — or App settings → **Sharing** → *"This app is
+   public and searchable"* → Save. Otherwise visitors are sent to a login page.
 
 ---
 
