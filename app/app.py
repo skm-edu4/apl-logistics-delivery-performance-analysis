@@ -19,8 +19,8 @@ import streamlit as st
 def _find_project_root() -> Path:
     """Locate the folder that holds data/ and outputs/.
 
-    Works whether this file sits at the repository root (Hugging Face Space)
-    or inside app/ (local checkout).
+    Works whether this file sits at the repository root (Streamlit Community
+    Cloud runs the root ``app.py`` shim) or inside app/ (local checkout).
     """
     here = Path(__file__).resolve().parent
     for candidate in (here, *here.parents):
@@ -150,6 +150,23 @@ with st.sidebar:
         'source extract has no order-date column. Use the scheduled-commitment '
         'slider above instead.</div>',
         unsafe_allow_html=True,
+    )
+
+    st.divider()
+    st.markdown("### 🔗 Project links")
+    st.markdown(
+        "- [📄 Research paper]"
+        "(https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/"
+        "research_paper.html)\n"
+        "- [📋 Executive summary]"
+        "(https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/"
+        "executive_summary.html)\n"
+        "- [💻 GitHub repository]"
+        "(https://github.com/skm-edu4/apl-logistics-delivery-performance-analysis)"
+    )
+    st.caption(
+        "APL Logistics (KWE Group) · 180,519 order records · "
+        "172,765 delivered orders analysed"
     )
 
 # ---------------------------------------------------------------- apply filters

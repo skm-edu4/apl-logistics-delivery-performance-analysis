@@ -35,7 +35,7 @@ HEADING_COLORS = {
 
 INLINE_RE = re.compile(r"(\*\*.+?\*\*|`[^`]+?`|\*[^*]+?\*)")
 IMAGE_RE = re.compile(r"^!\[(.*?)\]\((.*?)\)\s*$")
-LINK_RE = re.compile(r"\[([^\]]+)\]\([^)]*\)")
+LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]*)\)")
 
 
 # --------------------------------------------------------------------------
@@ -50,7 +50,11 @@ def shade_cell(cell, hex_color: str) -> None:
 
 def add_runs(par: "docx.text.paragraph.Paragraph", text: str, base_bold: bool = False) -> None:
     """Render **bold**, *italic* and `code` inline spans."""
-    text = LINK_RE.sub(r"\1", text)
+    # Markdown links become "label (url)" so Word readers still get the address.
+    text = LINK_RE.sub(
+        lambda m: f"{m.group(1)} ({m.group(2)})" if m.group(2) else m.group(1),
+        text,
+    )
     for part in INLINE_RE.split(text):
         if not part:
             continue

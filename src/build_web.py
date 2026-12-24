@@ -20,8 +20,8 @@ REPORTS = ROOT / "reports"
 FIGURES = ROOT / "outputs" / "figures"
 DOCS = ROOT / "docs"
 
-# Filled in once the Streamlit app is deployed (see README "Deployment").
-DASHBOARD_URL = ""
+# Live Streamlit deployment (Streamlit Community Cloud).
+DASHBOARD_URL = "https://apl-logistics-delivery-performance-analysis-4ddfrk88uud2fclbp8.streamlit.app/"
 
 CSS = """
 :root{--ink:#1a2b3c;--muted:#5d6d7e;--line:#e3e8ee;--brand:#1f4e79;--bg:#f7f9fb;}
@@ -119,7 +119,7 @@ def landing(paper_url: str | None = None) -> None:
     cards = [
         ("📄 Research Paper", "research_paper.html",
          "Full EDA, statistical testing, effect-size diagnosis, limitations and "
-         "prioritised recommendations. 15 figures, 16 tables."),
+         "prioritised recommendations. 15 figures, 17 tables."),
         ("📋 Executive Summary", "executive_summary.html",
          "Plain-language briefing for government and policy stakeholders: findings, "
          "policy relevance and recommended actions."),
@@ -133,7 +133,7 @@ def landing(paper_url: str | None = None) -> None:
     if DASHBOARD_URL:
         dash = (
             '<div class="card"><h3 style="margin-top:0">🚀 Live dashboard</h3>'
-            "<p>The full analytics application — five interactive modules with filters "
+            "<p>The full analytics application — six interactive modules with filters "
             "for shipping mode, region, market, customer segment and country, plus "
             "CSV downloads.</p>"
             f'<p><a href="{DASHBOARD_URL}" target="_blank" rel="noopener" '
@@ -177,6 +177,15 @@ effect sizes, one-way ANOVA and a deterministic promise-recalibration simulation
 <li><b>🚚 Shipping Mode Comparison</b> — mode-wise delay, efficiency index, SLA compliance</li>
 <li><b>🌍 Regional &amp; Market Heatmaps</b> — region × market heatmap, world choropleth, market efficiency</li>
 <li><b>👥 Customer Segment Impact</b> — segment scorecards, SLA exposure, profit at risk</li>
+<li><b>🗂️ Data Explorer</b> — aggregated or raw records with CSV download</li>
+</ul>
+
+<h2>Links</h2>
+<ul>
+<li><b>Live dashboard:</b> <a href="https://apl-logistics-delivery-performance-analysis-4ddfrk88uud2fclbp8.streamlit.app/">apl-logistics-delivery-performance-analysis-4ddfrk88uud2fclbp8.streamlit.app</a></li>
+<li><b>Source code:</b> <a href="https://github.com/skm-edu4/apl-logistics-delivery-performance-analysis">github.com/skm-edu4/apl-logistics-delivery-performance-analysis</a></li>
+<li><b>Research paper (Word):</b> <a href="research_paper.docx">download .docx</a></li>
+<li><b>Executive summary (Word):</b> <a href="executive_summary.docx">download .docx</a></li>
 </ul>
 """
     html += FOOTER

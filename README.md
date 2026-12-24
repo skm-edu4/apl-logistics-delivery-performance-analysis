@@ -22,8 +22,8 @@ This repository contains the complete internship project: a validated data pipel
 | 5 | Regional & market diagnostics | ✅ | `outputs/tables/regional_delay_index.csv`, `market_efficiency.csv`, `country_delay_index.csv` |
 | 6 | Customer segment impact analysis | ✅ | `outputs/tables/customer_segment_impact.csv` |
 | 7 | Five project KPIs | ✅ | `outputs/tables/kpi_summary.csv` + `outputs/kpis.json` |
-| 8 | Streamlit dashboard — 5 modules + 5 filters | ✅ | `app/app.py` |
-| 9 | Research paper (EDA, insights, recommendations) | ✅ | `reports/research_paper.md` **+ `.docx`** (15 figures, 16 tables) |
+| 8 | Streamlit dashboard — 6 modules + 6 filters | ✅ | `app/app.py` · **live:** https://apl-logistics-delivery-performance-analysis-4ddfrk88uud2fclbp8.streamlit.app/ |
+| 9 | Research paper (EDA, insights, recommendations) | ✅ | `reports/research_paper.md` **+ `.docx`** (15 figures, 17 tables) |
 | 10 | Executive summary for government stakeholders | ✅ | `reports/executive_summary.md` **+ `.docx`** |
 | 11 | Reproducible pipeline & tests | ✅ | `src/`, `tests/test_app.py` |
 
@@ -51,10 +51,14 @@ dataset ships in-repo so a fresh clone runs without the raw source.
 1. Open **https://share.streamlit.io** → **Sign in with GitHub**
 2. **Deploy an app** → Repository: `skm-edu4/apl-logistics-delivery-performance-analysis`
 3. Branch: `main` · Main file path: `app.py` (leave default) · **Deploy**
-4. The app is live at `https://<app-name>.streamlit.app`
-5. Make it viewable by anyone: open the app (signed in) → **Share** (top-right) →
-   **"Make this app public"** — or App settings → **Sharing** → *"This app is
-   public and searchable"* → Save. Otherwise visitors are sent to a login page.
+4. First build takes ~2–4 minutes (dependency install + 8.5 MB dataset download)
+
+**This project's live deployment:** https://apl-logistics-delivery-performance-analysis-4ddfrk88uud2fclbp8.streamlit.app/
+
+> Because the source repository is public, the deployed app is public by
+> default. If a deployment ever lands private, set it public from the app's
+> **Share → "Make this app public"**, or App settings → **Sharing** → *"This app
+> is public and searchable"*.
 
 ---
 
@@ -96,14 +100,17 @@ apl-logistics-analysis/
 ├── app.py                         ← Streamlit Cloud entry point (shim → app/app.py)
 ├── .streamlit/config.toml         ← headless / no-telemetry config
 ├── data/
-│   ├── apl_logistics_clean.csv    ← UTF-8 analytic dataset (180,519 × 44)
+│   ├── apl_logistics_clean.csv.gz ← UTF-8 analytic dataset (180,519 × 44), committed
+│   ├── apl_logistics_clean.csv    ← uncompressed copy, generated locally (not in git)
 │   └── cleaning_report.json       ← machine-readable validation report
 ├── src/
 │   ├── clean.py                   ← cleaning, standardisation, validation
 │   ├── analyze.py                 ← KPIs, diagnostics, figures, statistics
-│   └── build_docs.py              ← Markdown → DOCX document builder
+│   ├── build_docs.py              ← Markdown → DOCX document builder
+│   └── build_web.py               ← Markdown → HTML for the GitHub Pages site
 ├── app/
 │   └── app.py                     ← Streamlit dashboard
+├── docs/                          ← GitHub Pages site (paper, summary, figures)
 ├── reports/
 │   ├── research_paper.md / .docx  ← full EDA research paper
 │   └── executive_summary.md / .docx
@@ -241,8 +248,9 @@ Runs the dashboard through Streamlit's `AppTest` harness: initial render, all si
 
 ```
 Initial render OK.
-Tabs: [... 6 tabs ...] | Metrics: 8 | Charts: 19
-Filter (shipping mode) OK | Region filter OK | Sparse filter OK
+Filter (shipping mode) OK — metrics: 8 charts: 19
+Region filter OK — metrics: 8
+Sparse filter OK — warning shown: True | stopped cleanly: True
 ALL SMOKE TESTS PASSED
 ```
 

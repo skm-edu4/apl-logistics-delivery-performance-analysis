@@ -1,5 +1,5 @@
 {
-  "source_file": "/Users/skm/Downloads/APL_Logistics.csv",
+  "source_file": "APL_Logistics.csv",
   "rows_raw": 180519,
   "columns_raw": 40,
   "encoding_applied": "latin-1 -> utf-8",

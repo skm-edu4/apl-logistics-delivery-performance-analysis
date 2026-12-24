@@ -154,7 +154,8 @@ SAME_DAY_MODE = "Same Day"
 
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    report: dict = {"source_file": str(RAW)}
+    # Filename only: keeps the committed report portable across machines.
+    report: dict = {"source_file": RAW.name}
 
     # ---------------------------------------------------------------- load
     df = pd.read_csv(RAW, encoding="latin-1")

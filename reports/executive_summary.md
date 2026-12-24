@@ -122,10 +122,10 @@ Two honest qualifications:
 
 ### Deliverables provided
 
-1. **Research paper** — full exploratory data analysis, statistical testing, effect-size diagnosis, limitations and prioritised recommendations (Markdown + Word).
-2. **Live Streamlit dashboard** — five interactive modules: delivery performance overview, delay risk analysis, shipping mode comparison, regional and market heatmaps, customer segment impact; with filters for shipping mode, region, market, customer segment and country, plus downloadable data extracts.
-3. **Executive summary** — this document (Markdown + Word).
-4. **Reproducible pipeline** — cleaning, validation, KPI computation and figure generation as documented Python scripts with a machine-readable cleaning report and a full KPI/analysis table set.
+1. **Research paper** — full exploratory data analysis, statistical testing, effect-size diagnosis, limitations and prioritised recommendations (Markdown + Word): https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/research_paper.html
+2. **Live Streamlit dashboard** — six interactive modules: delivery performance overview, delay risk analysis, shipping mode comparison, regional and market heatmaps, customer segment impact, data explorer; with filters for shipping mode, region, market, customer segment and country, plus downloadable data extracts: https://apl-logistics-delivery-performance-analysis-4ddfrk88uud2fclbp8.streamlit.app/
+3. **Executive summary** — this document (Markdown + Word): https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/executive_summary.html
+4. **Reproducible pipeline** — cleaning, validation, KPI computation and figure generation as documented Python scripts with a machine-readable cleaning report and a full KPI/analysis table set: https://github.com/skm-edu4/apl-logistics-delivery-performance-analysis
 
 ---
 
