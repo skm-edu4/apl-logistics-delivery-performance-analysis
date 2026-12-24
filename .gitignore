@@ -22,7 +22,8 @@ data/apl_logistics_clean.csv
 
 # Hugging Face Space payload — assembled by deploy/build_space.sh so the
 # GitHub repo doesn't duplicate the 8.5 MB dataset. The Space README and
-# Streamlit config ARE committed.
+# Streamlit config ARE committed; app.py is a generated copy of app/app.py.
+deploy/hf_space/app.py
 deploy/hf_space/app/
 deploy/hf_space/data/
 deploy/hf_space/outputs/

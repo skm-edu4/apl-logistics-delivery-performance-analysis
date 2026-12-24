@@ -6,11 +6,14 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SPACE="$ROOT/deploy/hf_space"
 
-mkdir -p "$SPACE/app" "$SPACE/data" "$SPACE/outputs" "$SPACE/.streamlit"
+mkdir -p "$SPACE/data" "$SPACE/outputs" "$SPACE/.streamlit"
 
-cp "$ROOT/app/app.py"                     "$SPACE/app/app.py"
+cp "$ROOT/app/app.py"                     "$SPACE/app.py"
 cp "$ROOT/requirements.txt"               "$SPACE/requirements.txt"
 cp "$ROOT/outputs/kpis.json"              "$SPACE/outputs/kpis.json"
+
+# remove the stale nested layout from earlier builds
+rm -rf "$SPACE/app"
 
 # .streamlit/config.toml already lives inside deploy/hf_space/ — nothing to copy.
 

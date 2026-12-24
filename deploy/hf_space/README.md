@@ -5,7 +5,7 @@ colorFrom: blue
 colorTo: green
 sdk: streamlit
 sdk_version: 1.67.0
-app_file: app/app.py
+python_version: "3.11"
 pinned: false
 tags:
   - supply-chain

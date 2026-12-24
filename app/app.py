@@ -16,7 +16,20 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-ROOT = Path(__file__).resolve().parents[1]
+def _find_project_root() -> Path:
+    """Locate the folder that holds data/ and outputs/.
+
+    Works whether this file sits at the repository root (Hugging Face Space)
+    or inside app/ (local checkout).
+    """
+    here = Path(__file__).resolve().parent
+    for candidate in (here, *here.parents):
+        if (candidate / "data").is_dir() and (candidate / "outputs").is_dir():
+            return candidate
+    return here
+
+
+ROOT = _find_project_root()
 DATA = ROOT / "data" / "apl_logistics_clean.csv"
 KPI_JSON = ROOT / "outputs" / "kpis.json"
 
