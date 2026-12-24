@@ -1,0 +1,5 @@
+Shipping Mode,Orders,On-Time Rate (%),Late Rate (%),Early Rate (%),Avg Delay Gap (days),Max Delay Gap (days),Late Risk Ratio,Avg Actual Days,Avg Scheduled Days,Efficiency Index (0-100)
+Standard Class,103153,60.23,39.77,40.32,-0.006,2,0.3977,3.994,4.0,80.1
+Same Day,9293,52.07,47.93,0.0,0.479,1,0.4793,0.479,0.0,63.9
+First Class,26513,0.0,100.0,0.0,1.0,1,1.0,2.0,1.0,24.8
+Second Class,33806,20.17,79.83,0.0,1.993,4,0.7983,3.993,2.0,10.1

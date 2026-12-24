@@ -1,0 +1,11 @@
+Driver,Levels,Cramers V,Chi-Square,p-value,dof,Interpretation
+Shipping mode,4,0.4815,40058.7,0.0,3,Large
+Scheduled commitment (days),4,0.4815,40058.7,0.0,3,Large
+Order country,164,0.0576,573.6,4.1121915644554244e-47,163,Small
+Order region,23,0.0211,76.6,5.847411268463371e-08,22,Negligible
+Product category,50,0.0164,46.4,0.5810745048429368,49,Negligible
+Order stage,7,0.0109,20.5,0.0022094737660102014,6,Negligible
+Market,5,0.0067,7.8,0.09887827865770671,4,Negligible
+Department,11,0.0063,6.9,0.7380051051574562,10,Negligible
+Payment type,4,0.0055,5.2,0.15772592315240117,3,Negligible
+Customer segment,3,0.0035,2.1,0.3496442961171034,2,Negligible

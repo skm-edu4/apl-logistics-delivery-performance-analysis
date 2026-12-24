@@ -1,0 +1,12 @@
+Department Name,Orders,Late Risk Ratio,Avg Delay Gap (days)
+Pet Shop,472,0.6144,0.697
+Book Shop,391,0.5857,0.565
+Health and Beauty,346,0.5838,0.52
+Fitness,2374,0.58,0.587
+Outdoors,9267,0.58,0.578
+Technology,1396,0.5774,0.573
+Golf,31768,0.5728,0.564
+Apparel,46884,0.5722,0.573
+Footwear,13891,0.5722,0.559
+Fan Shop,64033,0.5719,0.559
+Discs Shop,1943,0.5677,0.552

@@ -1,0 +1,152 @@
+{
+  "orders_total": 180519,
+  "orders_delivered": 172765,
+  "orders_canceled": 7754,
+  "on_time_delivery_rate_pct": 42.71,
+  "strict_on_time_rate_pct": 18.64,
+  "early_delivery_rate_pct": 24.07,
+  "late_delivery_rate_pct": 57.29,
+  "average_delivery_delay_days": 0.565,
+  "average_delay_days_among_late": 1.618,
+  "late_delivery_risk_ratio": 0.5729,
+  "late_delivery_risk_pct": 57.29,
+  "total_order_value": 31644664.75,
+  "profit_exposed_to_delay": 2140051.68,
+  "avg_delay_gap_days": 0.565,
+  "median_delay_gap_days": 1.0,
+  "delayed_orders": 98977,
+  "delayed_order_value": 18082555.11,
+  "avg_delay_gap_delayed_only": 1.618,
+  "worst_region": "Central Africa",
+  "worst_region_delay_index": 105.0,
+  "best_region": "Canada",
+  "best_region_delay_index": 90.1,
+  "best_mode": "Standard Class",
+  "best_mode_index": 80.1,
+  "worst_mode": "Second Class",
+  "worst_mode_index": 10.1,
+  "top_delay_region_share_pct": 15.68,
+  "top_delay_regions": [
+    "Central America",
+    "Western Europe",
+    "South America",
+    "Oceania",
+    "Southeast Asia"
+  ],
+  "top_delay_countries": [
+    "United States",
+    "France",
+    "Mexico",
+    "Germany",
+    "Australia"
+  ],
+  "chi2_shipping_mode_vs_late_risk": 40058.67,
+  "chi2_p_value": 0.0,
+  "chi2_dof": 3,
+  "chi2_region_vs_late_risk": 76.59,
+  "chi2_region_p_value": 5.847411268463371e-08,
+  "anova_segment_f": 2.044,
+  "anova_segment_p": 0.12946924816800956,
+  "corr_actual_vs_scheduled": 0.514,
+  "effect_size_table": [
+    {
+      "Driver": "Shipping mode",
+      "Levels": 4,
+      "Cramers V": 0.4815,
+      "Chi-Square": 40058.7,
+      "p-value": 0.0,
+      "dof": 3,
+      "Interpretation": "Large"
+    },
+    {
+      "Driver": "Order region",
+      "Levels": 23,
+      "Cramers V": 0.0211,
+      "Chi-Square": 76.6,
+      "p-value": 5.847411268463371e-08,
+      "dof": 22,
+      "Interpretation": "Negligible"
+    },
+    {
+      "Driver": "Market",
+      "Levels": 5,
+      "Cramers V": 0.0067,
+      "Chi-Square": 7.8,
+      "p-value": 0.09887827865770671,
+      "dof": 4,
+      "Interpretation": "Negligible"
+    },
+    {
+      "Driver": "Customer segment",
+      "Levels": 3,
+      "Cramers V": 0.0035,
+      "Chi-Square": 2.1,
+      "p-value": 0.3496442961171034,
+      "dof": 2,
+      "Interpretation": "Negligible"
+    },
+    {
+      "Driver": "Order country",
+      "Levels": 164,
+      "Cramers V": 0.0576,
+      "Chi-Square": 573.6,
+      "p-value": 4.1121915644554244e-47,
+      "dof": 163,
+      "Interpretation": "Small"
+    },
+    {
+      "Driver": "Product category",
+      "Levels": 50,
+      "Cramers V": 0.0164,
+      "Chi-Square": 46.4,
+      "p-value": 0.5810745048429368,
+      "dof": 49,
+      "Interpretation": "Negligible"
+    },
+    {
+      "Driver": "Department",
+      "Levels": 11,
+      "Cramers V": 0.0063,
+      "Chi-Square": 6.9,
+      "p-value": 0.7380051051574562,
+      "dof": 10,
+      "Interpretation": "Negligible"
+    },
+    {
+      "Driver": "Payment type",
+      "Levels": 4,
+      "Cramers V": 0.0055,
+      "Chi-Square": 5.2,
+      "p-value": 0.15772592315240117,
+      "dof": 3,
+      "Interpretation": "Negligible"
+    },
+    {
+      "Driver": "Order stage",
+      "Levels": 7,
+      "Cramers V": 0.0109,
+      "Chi-Square": 20.5,
+      "p-value": 0.0022094737660102014,
+      "dof": 6,
+      "Interpretation": "Negligible"
+    },
+    {
+      "Driver": "Scheduled commitment (days)",
+      "Levels": 4,
+      "Cramers V": 0.4815,
+      "Chi-Square": 40058.7,
+      "p-value": 0.0,
+      "dof": 3,
+      "Interpretation": "Large"
+    }
+  ],
+  "promise_recalibration": {
+    "Current promise table": 42.71,
+    "Promise = mode median actual": 65.88,
+    "Promise = ceil(mode mean actual)": 68.46,
+    "Promise = mode p90 actual": 100.0
+  },
+  "promise_recalibration_lift_pp": 25.75,
+  "expedited_share_of_volume_pct": 34.900000000000006,
+  "expedited_share_of_delays_pct": 54.1
+}

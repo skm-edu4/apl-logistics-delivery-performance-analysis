@@ -1,0 +1,299 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Executive Summary — Delivery Performance, Delay Risk & Logistics Efficiency</title><style>
+:root{--ink:#1a2b3c;--muted:#5d6d7e;--line:#e3e8ee;--brand:#1f4e79;--bg:#f7f9fb;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+.wrap{max-width:940px;margin:0 auto;padding:36px 22px 80px;background:#fff;
+ min-height:100vh;box-shadow:0 0 30px rgba(0,0,0,.05);}
+.topbar{background:var(--brand);color:#fff;padding:14px 22px;font-size:14px;}
+.topbar a{color:#cfe3f7;margin-right:18px;text-decoration:none}
+.topbar a:hover{text-decoration:underline}
+h1{font-size:30px;line-height:1.25;margin:10px 0 6px;color:var(--ink)}
+h2{font-size:23px;margin:38px 0 12px;padding-bottom:7px;border-bottom:2px solid var(--brand);
+ color:var(--brand)}
+h3{font-size:19px;margin:26px 0 9px;color:#2c5f8a}
+h4{font-size:16px;margin:20px 0 8px;color:#3a3a3a}
+p{margin:11px 0}
+a{color:var(--brand)}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14.5px;
+ display:block;overflow-x:auto}
+th{background:var(--brand);color:#fff;text-align:left;padding:9px 11px;
+ font-weight:600;border:1px solid var(--brand)}
+td{padding:8px 11px;border:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:#eef3f8}
+code{background:#f1f4f8;padding:1.5px 5px;border-radius:4px;
+ font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#a03030}
+pre{background:#1a2b3c;color:#e8eef4;padding:15px 17px;border-radius:8px;
+ overflow-x:auto;font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace}
+pre code{background:none;color:inherit;padding:0}
+blockquote{margin:16px 0;padding:11px 18px;border-left:5px solid var(--brand);
+ background:#f4f6f9;color:#2c3e50;border-radius:0 7px 7px 0}
+img{max-width:100%;height:auto;display:block;margin:22px auto 6px;border-radius:7px;
+ border:1px solid var(--line)}
+em{color:#444}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+ul,ol{padding-left:26px}li{margin:5px 0}
+.card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+ border-radius:9px;padding:18px 22px;margin:16px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:13px;margin:20px 0}
+.kpi{background:#f7f9fb;border:1px solid var(--line);border-top:4px solid var(--brand);
+ border-radius:8px;padding:13px 15px}
+.kpi .v{font-size:25px;font-weight:700;color:var(--ink);line-height:1.15}
+.kpi .l{font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--line);
+ font-size:13.5px;color:var(--muted)}
+</style></head><body>
+<div class="topbar"><b>APL Logistics — Delivery Performance, Delay Risk &amp; Logistics Efficiency</b>
+&nbsp;·&nbsp; <a href="index.html">Home</a>
+<a href="research_paper.html">Research Paper</a>
+<a href="executive_summary.html">Executive Summary</a></div>
+<div class="wrap">
+<h1>Executive Summary</h1>
+<h2>Delivery Performance, Delay Risk and Logistics Efficiency in Global Supply Chain Operations</h2>
+<p><strong>Organisation:</strong> APL Logistics (KWE Group)<br>
+<strong>Prepared for:</strong> Government stakeholders and policy audiences<br>
+<strong>Evidence base:</strong> 180,519 order records covering 164 countries, 23 order regions, 5 global markets and 4 shipping modes<br>
+<strong>Companion deliverables:</strong> Full research paper (technical EDA, statistics, recommendations) and a live Streamlit analytics dashboard</p>
+<hr>
+<h3>Why this matters</h3>
+<p>Delivery reliability is not only a commercial metric. For a national trade and logistics ecosystem, delivery performance is a direct input into <strong>export competitiveness, customs and border efficiency, small-business market access and investor confidence</strong>. When promises made to customers are systematically missed, the cost is absorbed by businesses, by consumers and ultimately by the wider trade system: higher buffer stock, higher working-capital requirements, weaker contract enforcement and lower trust in cross-border fulfilment.</p>
+<p>This study measures, for the first time, how APL Logistics' global order-to-delivery operation actually performs against the promises it makes, where the delay is concentrated, and — critically — what is actually causing it.</p>
+<hr>
+<h3>What we measured</h3>
+<p>Every shipment was classified using a signed <strong>Delivery Delay Gap</strong>:</p>
+<blockquote>
+<p><strong>Delay Gap = actual shipping days − scheduled shipping days</strong></p>
+</blockquote>
+<ul>
+<li><strong>Positive</strong> → delivered late</li>
+<li><strong>Zero</strong> → delivered on time</li>
+<li><strong>Negative</strong> → delivered early</li>
+</ul>
+<p>Cancelled orders (4.30% of records) were excluded because they never reached the customer. This leaves <strong>172,765 delivered orders</strong> as the analytical base. All source data was cleaned, encoding-corrected, geography-standardised and validated: <strong>zero</strong> invalid duration values, <strong>zero</strong> status/gap contradictions, <strong>zero</strong> duplicate records.</p>
+<hr>
+<h3>Headline findings</h3>
+<table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Result</th>
+<th>Plain-language meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On-time delivery rate</strong></td>
+<td><strong>42.71%</strong></td>
+<td>Fewer than half of all shipments arrive by the promised date</td>
+</tr>
+<tr>
+<td>Late delivery risk ratio</td>
+<td><strong>0.5729</strong></td>
+<td>57.29% of deliveries miss their promise</td>
+</tr>
+<tr>
+<td>Average delivery delay</td>
+<td><strong>+0.565 days</strong></td>
+<td>The network runs about half a day behind, on average</td>
+</tr>
+<tr>
+<td>Average delay when late</td>
+<td><strong>+1.618 days</strong></td>
+<td>When it fails, it fails by roughly a day and a half</td>
+</tr>
+<tr>
+<td>Order value behind schedule</td>
+<td><strong>$18.08M of $31.64M (57.1%)</strong></td>
+<td>Delay tracks revenue almost exactly — it is not confined to low-value goods</td>
+</tr>
+<tr>
+<td>Profit on delayed orders</td>
+<td><strong>$2.14M of $3.81M (56.2%)</strong></td>
+<td>More than half of earned profit is attached to late shipments</td>
+</tr>
+<tr>
+<td>Largest single delay category</td>
+<td><strong>+1 day (33.6% of all orders)</strong></td>
+<td>The dominant failure is "one day later than promised"</td>
+</tr>
+</tbody>
+</table>
+<p>The network is <strong>not</strong> suffering from catastrophic breakdowns: 92.2% of orders arrive within two days of schedule and 24.07% arrive <em>early</em>. The problem is <strong>pervasive, shallow and structural</strong> — a scheduling-precision failure rather than a capacity failure.</p>
+<hr>
+<h3>What is actually causing the delay</h3>
+<p>We tested every plausible explanation — geography, market, customer type, product, payment method and order stage — and measured not only statistical significance but <strong>effect size</strong> (Cramér's V), because with 172,765 records almost everything can appear "significant".</p>
+<table>
+<thead>
+<tr>
+<th>Potential cause</th>
+<th>Effect size (Cramér's V)</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Shipping mode / promised delivery window</strong></td>
+<td><strong>0.482</strong></td>
+<td><strong>Large — the dominant cause</strong></td>
+</tr>
+<tr>
+<td>Order country</td>
+<td>0.058</td>
+<td>Small</td>
+</tr>
+<tr>
+<td>Order region</td>
+<td>0.021</td>
+<td>Negligible</td>
+</tr>
+<tr>
+<td>Product category</td>
+<td>0.016</td>
+<td>Negligible (p = 0.581)</td>
+</tr>
+<tr>
+<td>Order stage</td>
+<td>0.011</td>
+<td>Negligible</td>
+</tr>
+<tr>
+<td>Global market</td>
+<td>0.007</td>
+<td>Negligible (p = 0.099 — not significant)</td>
+</tr>
+<tr>
+<td>Payment type</td>
+<td>0.006</td>
+<td>Negligible (p = 0.158 — not significant)</td>
+</tr>
+<tr>
+<td><strong>Customer segment (Consumer / Corporate / Home Office)</strong></td>
+<td><strong>0.004</strong></td>
+<td><strong>Negligible (p = 0.350 — not significant)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>One factor dominates all others by an order of magnitude: the shipping mode — and therefore the delivery promise attached to it.</strong></p>
+<p>The mechanism is concrete and identifiable:</p>
+<ul>
+<li><strong>First Class</strong> promises 1 day but <em>always</em> takes exactly 2 days → <strong>100% structurally late</strong>, 0% on-time, with no possible operational remedy under the current promise.</li>
+<li><strong>Second Class</strong> promises 2 days but averages <strong>3.993 days</strong> — statistically identical to <strong>Standard Class</strong>, which averages <strong>3.994 days</strong> and promises 4 days. Customers buying an expedited service receive standard transit time against a promise kept only 20.17% of the time.</li>
+<li><strong>First Class + Second Class</strong> carry <strong>34.9% of all volume but generate 54.1% of all delays</strong> (1.75× and 1.39× their volume share respectively).</li>
+</ul>
+<p>By contrast, the geographic and commercial dimensions are nearly flat: the entire spread across 23 regions is <strong>90.1 to 105.0</strong> on a 100-point index; across five global markets it is <strong>4.7 percentage points</strong> and not statistically significant; across customer segments it is <strong>0.51 percentage points</strong> and not statistically significant.</p>
+<p><strong>Premium and enterprise customers are not being differentially penalised — they are exposed to exactly the same delay regime as everyone else</strong>, because the same mismeasured shipping modes are being selected for them. SLA exposure is therefore created at the point of order capture, not by customer tier.</p>
+<hr>
+<h3>The prize: an immediately actionable fix</h3>
+<p>We simulated resetting each shipping mode's commitment to its own achievable transit time:</p>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>On-time rate</th>
+<th>Improvement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Current promise table</td>
+<td><strong>42.71%</strong></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Promise set to each mode's median actual transit time</td>
+<td>65.88%</td>
+<td><strong>+23.17 pp</strong></td>
+</tr>
+<tr>
+<td><strong>Promise set to each mode's mean actual transit time</strong></td>
+<td><strong>68.46%</strong></td>
+<td><strong>+25.75 pp</strong></td>
+</tr>
+<tr>
+<td>Promise set to 90th percentile (upper bound)</td>
+<td>100.00%</td>
+<td>+57.29 pp</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Correcting the promise table alone — First Class to 2 days, Second Class to 4 days, Same Day to 1 day, Standard Class to 4 days — lifts measured on-time performance from 42.71% to 68.46%, a gain of 25.75 percentage points, at configuration cost only.</strong></p>
+<p>Two honest qualifications:</p>
+<ol>
+<li>This fixes <strong>measurement and commitment integrity</strong>, not physical transit speed. It removes promises that can never be met, stops penalties accruing against impossible targets, and restores credibility in the promise given to customers.</li>
+<li>Reaching a 90%+ standard subsequently requires genuine transit-time reduction — which this analysis has now scoped and baselined.</li>
+</ol>
+<p><strong>The sequence is: make the promise achievable first, then make the promise tighter.</strong></p>
+<hr>
+<h3>Recommendations</h3>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Action</th>
+<th>Cost</th>
+<th>Timing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td><strong>Recalibrate the promise table</strong> per shipping mode to achievable transit times</td>
+<td>Configuration only</td>
+<td>Immediate</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>Stand up routine delay-gap monitoring</strong> using the delivered dashboard — track on-time rate, average gap and mode efficiency index weekly</td>
+<td>Near zero</td>
+<td>Immediate</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><strong>Review the Second Class value proposition</strong> — it offers no speed advantage over Standard Class but carries a promise met only 20% of the time</td>
+<td>Commercial review</td>
+<td>0–3 months</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><strong>Make mode selection an SLA-aware front-end rule</strong> so that contracts with tighter windows are routed to <em>achievable</em> fast modes, not merely fast-promise modes</td>
+<td>Rule engine</td>
+<td>1–3 months</td>
+</tr>
+<tr>
+<td><strong>5</strong></td>
+<td><strong>Target the "+1 day" failure</strong>, which is 58.6% of all delays, on the three highest-volume lanes (Central America, Western Europe, South America = 39.2% of late orders)</td>
+<td>Operational</td>
+<td>3–6 months</td>
+</tr>
+<tr>
+<td><strong>6</strong></td>
+<td><strong>Rebuild the transit-time baseline per lane</strong> before attempting to tighten promises again</td>
+<td>Analytics</td>
+<td>3–6 months</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h3>Policy and wider-system relevance</h3>
+<ul>
+<li><strong>Trade facilitation.</strong> Predictable delivery windows are a core component of logistics performance. Eliminating structurally-unmeetable promises is a low-cost, high-credibility improvement to the reliability of cross-border fulfilment out of this network.</li>
+<li><strong>Measurement before intervention.</strong> The study demonstrates that regional and market-level escalation programmes would target a factor explaining roughly <strong>2%</strong> of the variance explained by shipping mode. Evidence-based prioritisation avoids dispersing effort across low-leverage interventions.</li>
+<li><strong>Consumer protection and SME access.</strong> Because delay is uniform across customer tiers, small and home-office buyers — who have least capacity to absorb buffer stock and working-capital float — carry the same delay burden as the largest accounts. A single front-end routing rule addresses this uniformly.</li>
+<li><strong>Foundation for the next phase.</strong> This analysis defines the target variable, the measurement rules and the data-quality boundaries required before any predictive or optimisation model can be validly deployed. The current <code>late_delivery_risk</code> field is a retrospective outcome, not a forward-looking risk score, and must be redefined from pre-despatch features before prediction is attempted.</li>
+</ul>
+<hr>
+<h3>Deliverables provided</h3>
+<ol>
+<li><strong>Research paper</strong> — full exploratory data analysis, statistical testing, effect-size diagnosis, limitations and prioritised recommendations (Markdown + Word).</li>
+<li><strong>Live Streamlit dashboard</strong> — five interactive modules: delivery performance overview, delay risk analysis, shipping mode comparison, regional and market heatmaps, customer segment impact; with filters for shipping mode, region, market, customer segment and country, plus downloadable data extracts.</li>
+<li><strong>Executive summary</strong> — this document (Markdown + Word).</li>
+<li><strong>Reproducible pipeline</strong> — cleaning, validation, KPI computation and figure generation as documented Python scripts with a machine-readable cleaning report and a full KPI/analysis table set.</li>
+</ol>
+<hr>
+<p><em>Baseline for the next phase: 42.71% on-time, +0.565 days average delay, 0.5729 late risk ratio, $2.14M profit behind schedule — measured across 172,765 delivered orders.</em></p>
+<footer>Delivery Performance, Delay Risk, and Logistics Efficiency Analysis in Global
+Supply Chain Operations · APL Logistics (KWE Group) · Source dataset: 180,519 order
+records · Delay gap = actual − scheduled shipping days</footer>
+</div></body></html>

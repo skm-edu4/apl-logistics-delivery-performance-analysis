@@ -1,0 +1,5 @@
+Scenario,On-Time Rate (%),Lift vs current (pp)
+Current promise table,42.71,0.0
+Promise = mode median actual,65.88,23.17
+Promise = ceil(mode mean actual),68.46,25.75
+Promise = mode p90 actual,100.0,57.29

@@ -1,0 +1,4 @@
+Customer Segment,Orders,On-Time Rate (%),Avg Delay Gap (days),Late Risk Ratio,Avg Actual Days,Avg Scheduled Days,Segment Delay Index
+Home Office,30817,42.41,0.579,0.5759,3.51,2.931,100.5
+Consumer,89420,42.69,0.566,0.5731,3.5,2.935,100.0
+Corporate,52528,42.92,0.557,0.5708,3.489,2.932,99.6

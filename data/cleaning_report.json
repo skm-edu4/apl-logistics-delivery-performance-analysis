@@ -1,0 +1,74 @@
+{
+  "source_file": "/Users/skm/Downloads/APL_Logistics.csv",
+  "rows_raw": 180519,
+  "columns_raw": 40,
+  "encoding_applied": "latin-1 -> utf-8",
+  "iso3_mapped_countries": 160,
+  "iso3_unmapped_countries": [
+    "Cuba",
+    "Djibouti",
+    "Guadalupe",
+    "Martinica"
+  ],
+  "regions_relabelled": {
+    "South of  USA ": "South of USA",
+    "US Center ": "US Center",
+    "West of USA ": "West of USA"
+  },
+  "regions": [
+    "Canada",
+    "Caribbean",
+    "Central Africa",
+    "Central America",
+    "Central Asia",
+    "East Africa",
+    "East of USA",
+    "Eastern Asia",
+    "Eastern Europe",
+    "North Africa",
+    "Northern Europe",
+    "Oceania",
+    "South America",
+    "South Asia",
+    "South of USA",
+    "Southeast Asia",
+    "Southern Africa",
+    "Southern Europe",
+    "US Center",
+    "West Africa",
+    "West Asia",
+    "West of USA",
+    "Western Europe"
+  ],
+  "markets": [
+    "Africa",
+    "Europe",
+    "Latin America",
+    "Pacific Asia",
+    "US & Canada"
+  ],
+  "countries_after_translation": 164,
+  "missing_before": {
+    "Customer Lname": 8,
+    "Customer Zipcode": 3,
+    "Country ISO3": 3721
+  },
+  "missing_after": {
+    "Country ISO3": 3721
+  },
+  "invalid_real_days": 0,
+  "invalid_sched_days": 0,
+  "canceled_rows": 7754,
+  "canceled_excluded_from_kpis": true,
+  "rows_delivered": 172765,
+  "status_vs_gap_mismatches": 0,
+  "risk_flag_mismatches": 0,
+  "exact_duplicate_rows": 0,
+  "same_day_rows": 9737,
+  "zero_real_days_rows": 5080,
+  "rows_final": 180519,
+  "columns_final": 44,
+  "output_csv": "/Users/skm/apl-logistics-analysis/data/apl_logistics_clean.csv",
+  "output_csv_gz": "/Users/skm/apl-logistics-analysis/data/apl_logistics_clean.csv.gz",
+  "duplicate_rows_removed": 0
+}

@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Generated 60 MB uncompressed dataset — regenerate with `python src/clean.py`.
+# The gzip copy (data/apl_logistics_clean.csv.gz, ~8 MB) IS committed so the
+# dashboard and analysis run straight from a fresh clone.
+data/apl_logistics_clean.csv
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editors
+.idea/
+.vscode/

@@ -1,0 +1,9 @@
+KPI,Value,Description
+On-Time Delivery Rate (%),42.71,% of orders delivered within (or ahead of) schedule
+Strict On-Time Rate (%),18.64,% of orders delivered exactly on the scheduled day
+Early Delivery Rate (%),24.07,% of orders delivered ahead of schedule
+Average Delivery Delay (Days),0.565,Mean actual − scheduled days across delivered orders
+Avg Delay Among Late Orders (Days),1.618,Mean excess days for orders that were delayed
+Late Delivery Risk Ratio,0.5729,Proportion of shipments flagged as late
+Shipping Mode Efficiency Index,10.1 – 80.1,0-100 composite across the four modes
+Regional Delay Index,90.1 – 105.0,Late risk vs network average (100 = average)
