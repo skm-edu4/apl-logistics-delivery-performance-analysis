@@ -26,6 +26,33 @@ This repository contains the complete internship project: a validated data pipel
 
 ---
 
+## 🔗 Submission links
+
+| Field | URL |
+|---|---|
+| GitHub repository | https://github.com/skm-edu4/apl-logistics-delivery-performance-analysis |
+| Research paper (HTML) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/research_paper.html |
+| Research paper (DOCX download) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/research_paper.docx |
+| Executive summary (HTML) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/executive_summary.html |
+| Executive summary (DOCX download) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/executive_summary.docx |
+| Project site (landing page) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/ |
+| Deployed Streamlit dashboard | *(filled in after Streamlit Community Cloud deploy — see below)* |
+| Project explanation video | *(record from `reports/video_script_project_explanation.md`)* |
+| Internship experience & feedback video | *(record from `reports/video_script_internship_experience.md`)* |
+
+### Deploying the dashboard (Streamlit Community Cloud)
+
+The repository is zero-config: the root `app.py` shim is the default main-file
+path, `requirements.txt` pins compatible versions, and the 8.5 MB gzipped
+dataset ships in-repo so a fresh clone runs without the raw source.
+
+1. Open **https://share.streamlit.io** → **Sign in with GitHub**
+2. **Deploy an app** → Repository: `skm-edu4/apl-logistics-delivery-performance-analysis`
+3. Branch: `main` · Main file path: `app.py` (leave default) · **Deploy**
+4. The app is live at `https://<app-name>.streamlit.app`
+
+---
+
 ## 🚀 Quick start
 
 ```bash
@@ -61,6 +88,8 @@ python3 -m venv venv
 apl-logistics-analysis/
 ├── README.md                      ← this file
 ├── requirements.txt
+├── app.py                         ← Streamlit Cloud entry point (shim → app/app.py)
+├── .streamlit/config.toml         ← headless / no-telemetry config
 ├── data/
 │   ├── apl_logistics_clean.csv    ← UTF-8 analytic dataset (180,519 × 44)
 │   └── cleaning_report.json       ← machine-readable validation report
