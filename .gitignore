@@ -27,3 +27,9 @@ deploy/hf_space/app.py
 deploy/hf_space/app/
 deploy/hf_space/data/
 deploy/hf_space/outputs/
+
+# ---- not part of the submission (kept locally only) ----
+# Abandoned Hugging Face deployment tooling (superseded by Streamlit Cloud).
+deploy/
+# Personal recording scripts for the two submission videos.
+reports/video_script_*.md

@@ -30,15 +30,14 @@ This repository contains the complete internship project: a validated data pipel
 
 | Field | URL |
 |---|---|
-| GitHub repository | https://github.com/skm-edu4/apl-logistics-delivery-performance-analysis |
-| Research paper (HTML) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/research_paper.html |
+| Github repository | https://github.com/skm-edu4/apl-logistics-delivery-performance-analysis |
+| Research paper | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/research_paper.html |
 | Research paper (DOCX download) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/research_paper.docx |
+| **Deployed project (Streamlit)** | https://apl-logistics-delivery-performance-analysis-4ddfrk88uud2fclbp8.streamlit.app/ |
+| **Project explanation video** | https://youtu.be/oTTf7AzhvFE |
+| **Internship experience & feedback video** | https://www.youtube.com/shorts/2CYnXpKRbak |
 | Executive summary (HTML) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/executive_summary.html |
-| Executive summary (DOCX download) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/executive_summary.docx |
 | Project site (landing page) | https://skm-edu4.github.io/apl-logistics-delivery-performance-analysis/ |
-| Deployed Streamlit dashboard | *(filled in after Streamlit Community Cloud deploy — see below)* |
-| Project explanation video | *(record from `reports/video_script_project_explanation.md`)* |
-| Internship experience & feedback video | *(record from `reports/video_script_internship_experience.md`)* |
 
 ### Deploying the dashboard (Streamlit Community Cloud)
 
@@ -50,6 +49,8 @@ dataset ships in-repo so a fresh clone runs without the raw source.
 2. **Deploy an app** → Repository: `skm-edu4/apl-logistics-delivery-performance-analysis`
 3. Branch: `main` · Main file path: `app.py` (leave default) · **Deploy**
 4. The app is live at `https://<app-name>.streamlit.app`
+5. Make it viewable by anyone: app menu (**⋮ → Settings → App permissions →
+   "Anyone can view this app" → Save**), otherwise visitors are sent to a login.
 
 ---
 
